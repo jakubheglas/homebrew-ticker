@@ -4,7 +4,7 @@ cask "ticker" do
 
   url "https://updates.tickertimer.app/downloads/stable/Ticker-#{version}.dmg"
   name "Ticker"
-  desc "Ticker keeps time tracking where you work: in your Mac menu bar. Start, switch, and log time without opening Jira or Tempo in your browser, so tracking fits naturally into your day."
+  desc "Menubar time tracker for Jira and Tempo"
   homepage "https://www.tickertimer.app/"
 
   livecheck do
