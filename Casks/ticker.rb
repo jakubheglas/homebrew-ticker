@@ -1,6 +1,6 @@
 cask "ticker" do
-  version "1.0.11.1"
-  sha256 "9573a98d26dc38eaef718f6be923bb9390d072ea0b4edd8551e3b84ccddb3952"
+  version "1.0.11.2"
+  sha256 "35bda64b1db4daf78b3e6419ec374040ade0ee82297e606298e34dbcaad40b74"
 
   url "https://updates.tickertimer.app/downloads/stable/Ticker-#{version}.dmg"
   name "Ticker"
